@@ -201,6 +201,8 @@ dotnet_naming_style.pascal_case_style.capitalization = pascal_case
 
 dotnet_diagnostic.CA1012.severity = warning
 dotnet_diagnostic.CA1822.severity = warning
+dotnet_diagnostic.IDE0001.severity = warning
+dotnet_diagnostic.IDE0002.severity = warning
 dotnet_diagnostic.IDE0005.severity = warning
 dotnet_diagnostic.IDE0007.severity = warning
 dotnet_diagnostic.IDE0011.severity = warning
